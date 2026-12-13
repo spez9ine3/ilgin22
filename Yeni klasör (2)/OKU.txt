@@ -1,0 +1,1 @@
+ZIP dosyasını tamamen çıkarıp index.html dosyasını Chrome ile açın. Mikrofon için HTTPS veya localhost önerilir (python -m http.server 8000 ve http://localhost:8000). Müzik tarayıcıda oluşturulur ve internet gerektirmez. Mesaj kutusu üç okuma onayıyla açılır. Mesajlar temsili olarak yazılmıştır.
